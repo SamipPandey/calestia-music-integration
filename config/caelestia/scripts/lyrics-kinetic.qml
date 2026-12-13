@@ -38,7 +38,7 @@ PanelWindow {
 
     Process {
         id: lyricProc
-        command: ["sh", "-c", "python3 "$HOME/.config/caelestia/scripts/lrc-feeder.py""]
+	command: ["sh", "-c", "python3 \"$HOME/.config/caelestia/scripts/lrc-feeder.py\""]
         running: true
         stdout: SplitParser {
             onRead: data => {

@@ -29,23 +29,23 @@ want to recreate or adapt this setup.
 
 ## Preview
 
-
-```{=html}
+### Desktop
 
 ![Caelestia desktop](assets/screenshots/desktop.png)
 
+### Animated lyrics
 
 ![Animated lyrics overlay](assets/screenshots/lyrics.png)
 
+### Audio visualizer
 
 ![Audio visualizer](assets/screenshots/visualizer.png)
 
-```
-```{=html}
+### Live demonstration
+
 ![Caelestia Music Integration demo](assets/demo.gif)
 
-For the higher-quality recording, [watch the MP4 demo](assets/demo.mp4).
-```
+[Watch the full-quality MP4 demo](assets/demo.mp4)
 ## Tested environment
 
 The original setup was assembled on:
@@ -420,9 +420,6 @@ repository, not to third-party projects or code copied from them.
 
 ## License
 
-Add a `LICENSE` file only after deciding which license applies to the
-original scripts and configuration in this repository. Before
-publishing, check the licenses and attribution requirements for any
-third-party code or configuration you redistribute.
-# calestia-music-integration
-# calestia-music-integration
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+
+The MIT License applies to original material in this repository. Third-party projects, libraries, and any redistributed upstream code retain their respective licenses and attribution requirements.
