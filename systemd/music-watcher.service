@@ -1,0 +1,12 @@
+[Unit]
+Description=Caelestia Music Watcher
+After=graphical-session.target
+PartOf=graphical-session.target
+
+[Service]
+ExecStart=/usr/bin/fish %h/.config/caelestia/scripts/music-watcher.fish
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=default.target
